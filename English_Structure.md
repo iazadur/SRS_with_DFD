@@ -74,9 +74,11 @@ To become the world's leading platform for authentic handmade crafts, preserving
 ### 2.1 Primary Users
 
 #### 2.1.1 Customers
+
 **Role**: End consumers seeking authentic handmade products
 
 **Activities**:
+
 - Discover products through search, browse, and recommendations
 - Learn about artisan stories and craft techniques
 - Personalize and customize orders
@@ -85,6 +87,7 @@ To become the world's leading platform for authentic handmade crafts, preserving
 - Track orders and manage wishlists
 
 **Needs**:
+
 - Authenticity guarantee
 - Easy discovery and search
 - Secure payment options
@@ -92,9 +95,11 @@ To become the world's leading platform for authentic handmade crafts, preserving
 - Order tracking and support
 
 #### 2.1.2 Artisans (Craftspeople)
+
 **Role**: Skilled makers creating and selling handmade products
 
 **Activities**:
+
 - Complete onboarding and verification process
 - Submit KYC documents and portfolio
 - Create and manage product listings
@@ -105,6 +110,7 @@ To become the world's leading platform for authentic handmade crafts, preserving
 - Access analytics and sales reports
 
 **Needs**:
+
 - Simple product listing process
 - Fair commission structure
 - Reliable payment system
@@ -112,9 +118,11 @@ To become the world's leading platform for authentic handmade crafts, preserving
 - Marketing and visibility support
 
 #### 2.1.3 Guest Users
+
 **Role**: Visitors exploring the platform without registration
 
 **Activities**:
+
 - Browse product catalog
 - View artisan profiles and stories
 - Read educational content
@@ -125,9 +133,11 @@ To become the world's leading platform for authentic handmade crafts, preserving
 ### 2.2 Administrative Users
 
 #### 2.2.1 Super Admin
+
 **Role**: Platform owner with full system access
 
 **Responsibilities**:
+
 - System configuration and settings
 - User role management
 - Integration management
@@ -135,9 +145,11 @@ To become the world's leading platform for authentic handmade crafts, preserving
 - Strategic decision-making
 
 #### 2.2.2 Admin
+
 **Role**: Platform manager handling day-to-day operations
 
 **Responsibilities**:
+
 - Artisan verification approval
 - Product moderation
 - Order oversight
@@ -145,27 +157,33 @@ To become the world's leading platform for authentic handmade crafts, preserving
 - Report generation
 
 #### 2.2.3 Moderators
+
 **Role**: Content and quality control specialists
 
 **Responsibilities**:
+
 - Review product submissions
 - Moderate reviews and content
 - Handle reported content
 - Ensure compliance with guidelines
 
 #### 2.2.4 Support Team
+
 **Role**: Customer and artisan assistance
 
 **Responsibilities**:
+
 - Respond to inquiries
 - Resolve issues and disputes
 - Provide platform guidance
 - Collect user feedback
 
 #### 2.2.5 Finance Team
+
 **Role**: Financial operations and compliance
 
 **Responsibilities**:
+
 - Manage payout processing
 - Handle refunds and disputes
 - Generate financial reports
@@ -186,6 +204,7 @@ To become the world's leading platform for authentic handmade crafts, preserving
 ### 3.1 Customer Journey
 
 **Phase 1: Discovery**
+
 1. Visitors land on platform through marketing, search, or referrals
 2. Explore cultural stories, craft techniques, and featured artisans
 3. Browse product catalogs by category, region, or technique
@@ -193,6 +212,7 @@ To become the world's leading platform for authentic handmade crafts, preserving
 5. View detailed product pages with high-quality images and stories
 
 **Phase 2: Engagement**
+
 1. Register account (email, phone, or social login)
 2. Configure profile and notification preferences
 3. Add products to cart or wishlist
@@ -200,6 +220,7 @@ To become the world's leading platform for authentic handmade crafts, preserving
 5. Request custom orders or personalization
 
 **Phase 3: Transaction**
+
 1. Review cart and apply any promotions
 2. Select shipping method and address
 3. Choose payment method (card, PayPal, COD)
@@ -207,6 +228,7 @@ To become the world's leading platform for authentic handmade crafts, preserving
 5. Receive order confirmation and tracking information
 
 **Phase 4: Post-Purchase**
+
 1. Track order status through real-time updates
 2. Receive product with authenticity certificate
 3. Leave reviews and ratings
@@ -217,6 +239,7 @@ To become the world's leading platform for authentic handmade crafts, preserving
 ### 3.2 Artisan Journey
 
 **Phase 1: Onboarding**
+
 1. Learn about platform benefits and commission structure
 2. Complete registration with business information
 3. Submit KYC documents for verification
@@ -226,6 +249,7 @@ To become the world's leading platform for authentic handmade crafts, preserving
 7. Receive verification badge upon approval
 
 **Phase 2: Setup**
+
 1. Access artisan dashboard for first time
 2. Complete guided product creation tutorial
 3. Set up bank account for payouts
@@ -233,6 +257,7 @@ To become the world's leading platform for authentic handmade crafts, preserving
 5. Create first product listings with images and descriptions
 
 **Phase 3: Operations**
+
 1. Publish products (subject to moderation)
 2. Receive order notifications
 3. Manage inventory and production schedules
@@ -242,6 +267,7 @@ To become the world's leading platform for authentic handmade crafts, preserving
 7. Respond to reviews
 
 **Phase 4: Growth**
+
 1. Access sales analytics and insights
 2. Receive scheduled payouts
 3. Expand product catalog
@@ -253,6 +279,7 @@ To become the world's leading platform for authentic handmade crafts, preserving
 ### 3.3 Platform Orchestration
 
 The platform continuously:
+
 1. **Routes orders** through checkout, payment authorization, and multi-artisan fulfillment coordination
 2. **Distributes updates** via email, SMS, and in-app notifications
 3. **Facilitates communication** between customers, artisans, and support
@@ -265,6 +292,7 @@ The platform continuously:
 ## 4. Platform Capabilities
 
 ### 4.1 Identity & Trust
+
 - **JWT Authentication**: Secure token-based user sessions
 - **Two-Factor Authentication (2FA)**: Optional additional security layer
 - **Artisan Verification Workflow**: Multi-step KYC and portfolio review
@@ -273,6 +301,7 @@ The platform continuously:
 - **Profile Management**: Rich user and artisan profiles with stories
 
 ### 4.2 Catalog & Storytelling
+
 - **Craft Taxonomy**: Hierarchical category structure by craft type
 - **Product Variants**: Size, color, material, and customization options
 - **Media Galleries**: High-resolution images with zoom and 360° views
@@ -281,6 +310,7 @@ The platform continuously:
 - **Product Narratives**: Crafting process and material sourcing details
 
 ### 4.3 Commerce & Fulfillment
+
 - **Advanced Search**: Elasticsearch-powered fast and relevant results
 - **Shopping Cart**: Persistent cart with real-time availability checks
 - **Secure Checkout**: Multiple payment methods with PCI compliance
@@ -290,6 +320,7 @@ The platform continuously:
 - **Order Management**: Complete lifecycle from placement to delivery
 
 ### 4.4 Financial Management
+
 - **Commission Rules**: Configurable tiered commission structure
 - **Payment Settlement**: Automatic hold and release cycles
 - **Payout Scheduling**: Regular disbursements to artisans
@@ -298,6 +329,7 @@ The platform continuously:
 - **Transaction History**: Complete audit trail for compliance
 
 ### 4.5 Engagement & Community
+
 - **Review System**: Star ratings with verified purchase badges
 - **Messaging**: Direct customer-artisan communication
 - **Notifications**: Multi-channel (email, SMS, in-app) alerts
@@ -307,6 +339,7 @@ The platform continuously:
 - **Social Sharing**: Easy sharing to social media platforms
 
 ### 4.6 Administration & Moderation
+
 - **Role-Based Access Control**: Granular permissions by user role
 - **Moderation Queues**: Product, review, and content approval workflows
 - **Dispute Handling**: Structured resolution process with evidence collection
@@ -320,6 +353,7 @@ The platform continuously:
 ### 5.1 Core Data Stores
 
 **MongoDB (Primary Database)**
+
 - User accounts, profiles, and authentication
 - Product catalog with variants and metadata
 - Orders, order items, and fulfillment tracking
@@ -328,6 +362,7 @@ The platform continuously:
 - CMS content and configurations
 
 **Redis (Cache & Queue Layer)**
+
 - Session management and JWT blacklist
 - Shopping cart persistence
 - Rate limiting and throttling
@@ -336,6 +371,7 @@ The platform continuously:
 - OTP storage for 2FA
 
 **Elasticsearch (Search Engine)**
+
 - Product search index with relevance scoring
 - Artisan profile search
 - Full-text search with faceted filtering
@@ -344,6 +380,7 @@ The platform continuously:
 ### 5.2 Media & Content Delivery
 
 **Storage (AWS S3 / Cloudinary)**
+
 - Product images and galleries
 - Artisan portfolio and KYC documents
 - User-generated content (reviews, messages)
@@ -351,6 +388,7 @@ The platform continuously:
 - Generated documents (invoices, certificates)
 
 **CDN (CloudFront / Cloudflare)**
+
 - Fast global content delivery
 - Image optimization and transformation
 - Reduced latency for media assets
@@ -359,6 +397,7 @@ The platform continuously:
 ### 5.3 External Service Integrations
 
 **Payment Gateways**
+
 - Stripe: Primary card processing and payouts
 - PayPal: Alternative payment method
 - Local Payment Gateway: Regional payment support
@@ -366,6 +405,7 @@ The platform continuously:
 - Webhook handling for real-time updates
 
 **Shipping Carriers**
+
 - FedEx API: Express and international shipping
 - UPS API: Standard shipping services
 - USPS API: Economy domestic shipping
@@ -374,12 +414,14 @@ The platform continuously:
 - Label generation and tracking
 
 **Communication Services**
+
 - SendGrid / AWS SES: Transactional emails
 - Twilio: SMS notifications and 2FA
 - Firebase: Push notifications (future mobile app)
 - Template management and personalization
 
 **Analytics & Monitoring**
+
 - Google Analytics: Web traffic and user behavior
 - Mixpanel: Event tracking and funnels
 - Sentry: Error tracking and monitoring
@@ -389,11 +431,13 @@ The platform continuously:
 ### 5.4 Security & Compliance
 
 **Transport Security**
+
 - TLS 1.3 for all data in transit
 - HTTPS enforcement across all endpoints
 - Secure WebSocket connections (WSS)
 
 **Data Protection**
+
 - AES-256 encryption at rest for sensitive data
 - Encrypted database backups
 - Secure document storage with access controls
@@ -401,6 +445,7 @@ The platform continuously:
 - GDPR-aligned data handling and retention
 
 **Authentication & Authorization**
+
 - JWT token-based authentication
 - Bcrypt password hashing (12+ rounds)
 - OAuth 2.0 for social login
@@ -412,12 +457,14 @@ The platform continuously:
 ### 6.1 User Experience & Accessibility
 
 **Responsive Design**
+
 - Mobile-first approach with progressive enhancement
 - Adaptive layouts for all screen sizes (320px to 4K)
 - Touch-optimized interactions for mobile/tablet
 - Fast load times (<2 seconds for product pages)
 
 **Accessibility Standards**
+
 - WCAG 2.1 Level AA compliance
 - Screen reader compatibility
 - Keyboard navigation support
@@ -426,6 +473,7 @@ The platform continuously:
 - Semantic HTML structure
 
 **Multilingual Support**
+
 - English as primary language
 - Support for local languages
 - RTL language support where applicable
@@ -434,18 +482,21 @@ The platform continuously:
 ### 6.2 Architecture & Scalability
 
 **Microservices Architecture**
+
 - Loosely coupled, independently deployable services
 - Service-oriented design with clear boundaries
 - API gateway for routing and load balancing
 - Event-driven architecture for async operations
 
 **Containerization & Orchestration**
+
 - Docker containers for all services
 - Kubernetes for container orchestration
 - Auto-scaling based on load and metrics
 - Service mesh for inter-service communication
 
 **Horizontal Scalability**
+
 - Stateless application design
 - Database read replicas for load distribution
 - Redis cluster for distributed caching
@@ -455,6 +506,7 @@ The platform continuously:
 ### 6.3 Development & Deployment
 
 **CI/CD Pipelines**
+
 - Automated builds on code commits
 - Comprehensive test suites (unit, integration, e2e)
 - Automated security scanning
@@ -463,6 +515,7 @@ The platform continuously:
 - Automated rollback on failure
 
 **Code Quality**
+
 - Consistent coding standards and linting
 - Code review process for all changes
 - Minimum 80% test coverage
@@ -471,6 +524,7 @@ The platform continuously:
 - Performance profiling
 
 **Testing Strategy**
+
 - Unit tests for business logic
 - Integration tests for API endpoints
 - End-to-end tests for critical flows
@@ -481,6 +535,7 @@ The platform continuously:
 ### 6.4 Monitoring & Observability
 
 **Application Monitoring**
+
 - Real-time performance metrics
 - Error tracking and alerting
 - Distributed tracing for request flows
@@ -488,6 +543,7 @@ The platform continuously:
 - Custom business metrics dashboards
 
 **Health Checks**
+
 - Service health endpoints
 - Database connectivity monitoring
 - External service availability checks
@@ -495,6 +551,7 @@ The platform continuously:
 - On-call rotation for critical issues
 
 **Disaster Recovery**
+
 - Automated database backups (every 6 hours)
 - Geo-redundant backup storage
 - Point-in-time recovery capability
@@ -505,6 +562,7 @@ The platform continuously:
 ### 6.5 Compliance & Governance
 
 **E-commerce Regulations**
+
 - Consumer protection law compliance
 - Return and refund policy transparency
 - Clear pricing and fee disclosure
@@ -512,6 +570,7 @@ The platform continuously:
 - Cookie consent management
 
 **Fair Trade Standards**
+
 - Transparent artisan compensation
 - Fair commission structure
 - Prompt payment processing
@@ -519,6 +578,7 @@ The platform continuously:
 - Support for certified fair trade artisans
 
 **Data Protection**
+
 - GDPR compliance for EU customers
 - Data minimization principles
 - User consent management
@@ -526,6 +586,7 @@ The platform continuously:
 - Data breach notification procedures
 
 **Cultural Authenticity**
+
 - Verification of craft authenticity
 - Prevention of cultural appropriation
 - Respect for traditional knowledge
@@ -533,6 +594,7 @@ The platform continuously:
 - Cultural sensitivity guidelines
 
 **Payment Security**
+
 - PCI DSS Level 1 compliance
 - Tokenization of payment data
 - Secure payment processing
@@ -544,6 +606,7 @@ The platform continuously:
 ### 7.1 Phase 1: MVP Foundation (Months 1-6)
 
 **Core Marketplace Features**
+
 - User registration and authentication (JWT, 2FA)
 - Artisan verification workflow with KYC
 - Product catalog with categories and variants
@@ -554,6 +617,7 @@ The platform continuously:
 - Basic admin panel
 
 **Success Criteria**
+
 - 100+ verified artisans onboarded
 - 1,000+ products listed
 - $50K+ GMV in first 6 months
@@ -562,6 +626,7 @@ The platform continuously:
 - <2s average page load time
 
 **Timeline**
+
 - Months 1-2: Architecture, auth, user management
 - Months 3-4: Product catalog, search, cart
 - Months 5-6: Checkout, payments, admin panel, testing
@@ -569,6 +634,7 @@ The platform continuously:
 ### 7.2 Phase 2: Enhancement & Growth (Months 7-12)
 
 **Advanced Features**
+
 - Elasticsearch advanced search with filters
 - Custom order workflow with quotes
 - Review and rating system
@@ -579,17 +645,20 @@ The platform continuously:
 - Enhanced admin moderation tools
 
 **Mobile Experience**
+
 - Responsive web optimization
 - Mobile app planning and design
 - Push notification infrastructure
 
 **Personalization**
+
 - Recommendation engine
 - Personalized homepage
 - Email marketing automation
 - Artisan following and updates
 
 **Success Criteria**
+
 - 500+ active artisans
 - 10,000+ products
 - $500K+ GMV
@@ -600,12 +669,14 @@ The platform continuously:
 ### 7.3 Phase 3: Scale & Innovation (Year 2+)
 
 **Mobile Applications**
+
 - Native iOS app
 - Native Android app
 - Mobile-first features (AR preview, location services)
 - Push notifications and mobile payments
 
 **Advanced Technology**
+
 - AI-powered product recommendations
 - Visual search (search by image)
 - AR product preview (see items in your space)
@@ -613,6 +684,7 @@ The platform continuously:
 - Predictive inventory management
 
 **Community Features**
+
 - Virtual craft workshops and live events
 - Artisan collaboration projects
 - Customer craft challenges
@@ -620,6 +692,7 @@ The platform continuously:
 - Forum and community discussions
 
 **International Expansion**
+
 - Multi-currency support
 - Regional payment methods
 - International shipping optimization
@@ -627,12 +700,14 @@ The platform continuously:
 - Regional fulfillment centers
 
 **B2B Features**
+
 - Wholesale ordering for businesses
 - Corporate gifting programs
 - Bulk order discounts
 - Custom branding options
 
 **Success Criteria**
+
 - 2,000+ active artisans globally
 - 100,000+ products
 - $5M+ annual GMV
@@ -643,6 +718,7 @@ The platform continuously:
 ### 7.4 Continuous Measurement & Optimization
 
 **Business Metrics**
+
 - **GMV (Gross Merchandise Value)**: Total sales value
 - **Active Artisans**: Monthly active sellers
 - **Customer Acquisition Cost (CAC)**: Marketing efficiency
@@ -651,6 +727,7 @@ The platform continuously:
 - **Average Order Value (AOV)**: Per-order revenue
 
 **Operational Metrics**
+
 - **Fulfillment SLA**: Time from order to delivery
 - **Order Accuracy**: Correct orders percentage
 - **Return Rate**: Product returns vs total orders
@@ -658,6 +735,7 @@ The platform continuously:
 - **Response Time**: Customer support resolution
 
 **Satisfaction Scores**
+
 - **Customer Satisfaction (CSAT)**: Post-purchase feedback
 - **Net Promoter Score (NPS)**: Customer loyalty
 - **Artisan Satisfaction**: Platform usability and fairness
@@ -665,6 +743,7 @@ The platform continuously:
 - **Platform Trust Score**: Authenticity and reliability
 
 **Technical Metrics**
+
 - **System Uptime**: 99.9% target
 - **API Response Time**: <500ms (p95)
 - **Search Performance**: <1s query response
@@ -674,18 +753,21 @@ The platform continuously:
 ### 7.5 Strategic Initiatives
 
 **Sustainability Goals**
+
 - Carbon-neutral shipping options
 - Eco-friendly packaging partnerships
 - Artisan sustainability certifications
 - Circular economy features (repair, resell)
 
 **Social Impact**
+
 - Artisan training and education programs
 - Microloans for artisan growth
 - Fair trade certification support
 - Cultural heritage preservation projects
 
 **Partnership Development**
+
 - Fair trade organizations
 - Cultural heritage institutions
 - Tourism boards (craft tourism)
@@ -699,18 +781,21 @@ The platform continuously:
 ### 8.1 Platform Success Indicators
 
 **Market Penetration**
+
 - Become top 3 handmade marketplace in target regions
 - 80% of artisan applications approved
 - 70% customer retention rate year-over-year
 - 40% of orders from repeat customers
 
 **Quality Standards**
+
 - 4.5+ average product rating
 - <2% order dispute rate
 - 95%+ on-time delivery rate
 - <5% return rate
 
 **Financial Health**
+
 - Positive unit economics by month 12
 - Profitability by month 18
 - 30% year-over-year GMV growth
@@ -719,12 +804,14 @@ The platform continuously:
 ### 8.2 Artisan Success Metrics
 
 **Earnings & Growth**
+
 - Average monthly income growth of 20%
 - 80% of artisans receive first payout within 30 days
 - 60% of artisans expand product catalog after 6 months
 - 90% artisan satisfaction with payout process
 
 **Visibility & Reach**
+
 - Average 10X increase in artisan customer reach
 - 50% of artisans featured in curated collections
 - 70% of products discovered through search
@@ -733,12 +820,14 @@ The platform continuously:
 ### 8.3 Customer Success Metrics
 
 **Satisfaction & Trust**
+
 - 4.5+ platform rating
 - NPS score >50
 - 90% would recommend to friends
 - 85% trust product authenticity
 
 **Engagement**
+
 - Average 3+ orders per year per customer
 - 50% join wishlist or follow artisans
 - 30% leave reviews on purchases
@@ -751,24 +840,28 @@ The platform continuously:
 ### 9.1 For Customers
 
 **Authenticity Guaranteed**
+
 - Every product verified as genuinely handmade
 - Direct connection to the artisan who made it
 - Certificates of authenticity
 - Transparent sourcing and materials
 
 **Unique & Meaningful**
+
 - One-of-a-kind items not found elsewhere
 - Products with cultural significance and stories
 - Support for traditional crafts and techniques
 - Personalization and customization options
 
 **Conscious Shopping**
+
 - Fair compensation for artisans
 - Ethical sourcing and production
 - Support for sustainable practices
 - Contribute to cultural preservation
 
 **Exceptional Experience**
+
 - Easy discovery of unique products
 - Secure and convenient checkout
 - Real-time order tracking
@@ -777,24 +870,28 @@ The platform continuously:
 ### 9.2 For Artisans
 
 **Global Marketplace Access**
+
 - Reach customers worldwide
 - No geographical limitations
 - 24/7 storefront
 - Marketing and visibility support
 
 **Fair & Transparent**
+
 - Clear commission structure
 - No hidden fees
 - Reliable, scheduled payouts
 - Own your pricing
 
 **Tools & Support**
+
 - Easy product listing process
 - Inventory management tools
 - Order fulfillment assistance
 - Analytics and insights
 
 **Community & Growth**
+
 - Connect with other artisans
 - Featured showcases and promotions
 - Skill development resources
@@ -803,18 +900,21 @@ The platform continuously:
 ### 9.3 For Society
 
 **Cultural Preservation**
+
 - Document traditional craft techniques
 - Support artisan heritage and stories
 - Educate consumers about craftsmanship
 - Prevent loss of traditional skills
 
 **Economic Development**
+
 - Create sustainable livelihoods for artisans
 - Support local economies
 - Promote fair trade practices
 - Enable artisan entrepreneurship
 
 **Sustainable Commerce**
+
 - Reduce mass production demand
 - Support eco-friendly materials
 - Promote quality over quantity
@@ -830,6 +930,7 @@ The platform continuously:
 ---
 
 **Related Documentation**:
+
 - [README - Navigation Hub](./README.md)
 - [Software Requirements Specification](./SRS_Documents.md)
 - [Data Flow Diagrams](./DFD.md)
